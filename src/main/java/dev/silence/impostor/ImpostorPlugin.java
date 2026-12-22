@@ -20,6 +20,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.Comparator;
 
 public class ImpostorPlugin extends JavaPlugin implements Listener {
     enum Role { INNOCENT, DETECTIVE, IMPOSTOR, MEDIC, HERO }
