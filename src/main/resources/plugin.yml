@@ -1,0 +1,8 @@
+name: ImpostorMinigame
+version: 1.0.0
+main: dev.silence.impostor.ImpostorPlugin
+api-version: '26.2'
+commands:
+  mafia:
+    description: Impostor minigame
+    usage: /mafia <setup|join|start|stop>
